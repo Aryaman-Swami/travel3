@@ -435,7 +435,7 @@ a {
 }
 
 .header-text h2{
-    font-size: 6rem;
+    font-size: 5rem;
     font-weight: 600;
 }
 
@@ -453,12 +453,12 @@ a {
 
 /* Animation */
 .anim-typewriter{
-  animation: typewriter 4s steps(31) 1s 1 normal both,
-             blinkTextCursor 500ms steps(31) infinite normal;
+  animation: typewriter 6s steps(42) 1s 1 normal both,
+             blinkTextCursor 700ms steps(42) infinite normal;
 }
 @keyframes typewriter{
   from{width: 0;}
-  to{width: 15.2em;}
+  to{width: 21.2em;}
 }
 @keyframes blinkTextCursor{
   from{border-right-color: rgba(255,255,255,.75);}
